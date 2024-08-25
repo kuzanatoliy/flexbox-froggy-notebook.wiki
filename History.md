@@ -13,3 +13,5 @@
 [FFN-7: add pipeline for e2e testing](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/7)
 
 [FFN-8: update project documentation](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/8)
+
+[FFN-9: add pipeline for version updates](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/9)
