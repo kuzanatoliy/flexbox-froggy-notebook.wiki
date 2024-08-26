@@ -1,4 +1,4 @@
-[FFN-1: configure commitlint](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/1)
+[FFN-1: configure commitlint](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/1) - Done
 
 [FFN-2: initialize quality gates](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/2)
 
@@ -14,4 +14,4 @@
 
 [FFN-8: update project documentation](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/8)
 
-[FFN-9: add pipeline for version updates](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/9)
+[FFN-9: add pipeline for version updates](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/9) - Done
