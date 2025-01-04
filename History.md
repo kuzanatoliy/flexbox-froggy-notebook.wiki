@@ -16,4 +16,4 @@
 
 [FFN-9: add pipeline for version updates](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/9) - Done
 
-[FFN-10: use fixed runner for pipelines](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/18)
+[FFN-10: use fixed runner for pipelines](https://github.com/kuzanatoliy/flexbox-froggy-notebook/issues/18) - Done
